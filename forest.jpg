@@ -1,0 +1,1200 @@
+<!doctype html>
+<!--[if lt IE 9]><html class="no-js no-svg ie lt-ie9 lt-ie8 lt-ie7" lang="en-US"><![endif]-->
+<!--[if IE 9]><html class="no-js no-svg ie ie9 lt-ie9 lt-ie8" lang="en-US"><![endif]-->
+<!--[if gt IE 9]><!--><html class="no-js no-svg" lang="en-US"><!--<![endif]-->
+    <head>
+        <meta charset="UTF-8"/>
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+                                            <meta property="og:image" content="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661.jpg" />
+                <meta property="og:image:url" content="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661.jpg" />
+                            
+        <script type="importmap">
+            {
+              "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.168.0/examples/jsm/"
+              }
+            }
+        </script>
+
+        <!-- Start VWO Async SmartCode -->
+        <link rel="preconnect" href="https://dev.visualwebsiteoptimizer.com" />
+        <script type='text/javascript' id='vwoCode'>window.addEventListener('DOMContentLoaded', function() {
+            window._vwo_code || (function() {
+                var account_id=827173,
+                    version=2.1,
+                    settings_tolerance=2000,
+                    hide_element='body',
+                    hide_element_style = 'opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;transition:none !important;',
+                    /* DO NOT EDIT BELOW THIS LINE */
+                    f=false,w=window,d=document,v=d.querySelector('#vwoCode'),cK='_vwo_'+account_id+'_settings',cc={};try{var c=JSON.parse(localStorage.getItem('_vwo_'+account_id+'_config'));cc=c&&typeof c==='object'?c:{}}catch(e){}var stT=cc.stT==='session'?w.sessionStorage:w.localStorage;code={nonce:v&&v.nonce,use_existing_jquery:function(){return typeof use_existing_jquery!=='undefined'?use_existing_jquery:undefined},library_tolerance:function(){return typeof library_tolerance!=='undefined'?library_tolerance:undefined},settings_tolerance:function(){return cc.sT||settings_tolerance},hide_element_style:function(){return'{'+(cc.hES||hide_element_style)+'}'},hide_element:function(){if(performance.getEntriesByName('first-contentful-paint')[0]){return''}return typeof cc.hE==='string'?cc.hE:hide_element},getVersion:function(){return version},finish:function(e){if(!f){f=true;var t=d.getElementById('_vis_opt_path_hides');if(t)t.parentNode.removeChild(t);if(e)(new Image).src='https://dev.visualwebsiteoptimizer.com/ee.gif?a='+account_id+e}},finished:function(){return f},addScript:function(e){var t=d.createElement('script');t.type='text/javascript';if(e.src){t.src=e.src}else{t.text=e.text}v&&t.setAttribute('nonce',v.nonce);d.getElementsByTagName('head')[0].appendChild(t)},load:function(e,t){var n=this.getSettings(),i=d.createElement('script'),r=this;t=t||{};if(n){i.textContent=n;d.getElementsByTagName('head')[0].appendChild(i);if(!w.VWO||VWO.caE){stT.removeItem(cK);r.load(e)}}else{var o=new XMLHttpRequest;o.open('GET',e,true);o.withCredentials=!t.dSC;o.responseType=t.responseType||'text';o.onload=function(){if(t.onloadCb){return t.onloadCb(o,e)}if(o.status===200||o.status===304){_vwo_code.addScript({text:o.responseText})}else{_vwo_code.finish('&e=loading_failure:'+e)}};o.onerror=function(){if(t.onerrorCb){return t.onerrorCb(e)}_vwo_code.finish('&e=loading_failure:'+e)};o.send()}},getSettings:function(){try{var e=stT.getItem(cK);if(!e){return}e=JSON.parse(e);if(Date.now()>e.e){stT.removeItem(cK);return}return e.s}catch(e){return}},init:function(){if(d.URL.indexOf('__vwo_disable__')>-1)return;var e=this.settings_tolerance();w._vwo_settings_timer=setTimeout(function(){_vwo_code.finish();stT.removeItem(cK)},e);var t;if(this.hide_element()!=='body'){t=d.createElement('style');var n=this.hide_element(),i=n?n+this.hide_element_style():'',r=d.getElementsByTagName('head')[0];t.setAttribute('id','_vis_opt_path_hides');v&&t.setAttribute('nonce',v.nonce);t.setAttribute('type','text/css');if(t.styleSheet)t.styleSheet.cssText=i;else t.appendChild(d.createTextNode(i));r.appendChild(t)}else{t=d.getElementsByTagName('head')[0];var i=d.createElement('div');i.style.cssText='z-index: 2147483647 !important;position: fixed !important;left: 0 !important;top: 0 !important;width: 100% !important;height: 100% !important;background: white !important;';i.setAttribute('id','_vis_opt_path_hides');i.classList.add('_vis_hide_layer');t.parentNode.insertBefore(i,t.nextSibling)}var o=window._vis_opt_url||d.URL,s='https://dev.visualwebsiteoptimizer.com/j.php?a='+account_id+'&u='+encodeURIComponent(o)+'&vn='+version;if(w.location.search.indexOf('_vwo_xhr')!==-1){this.addScript({src:s})}else{this.load(s+'&x=true')}}};w._vwo_code=code;code.init();})();
+        });</script>
+        <!-- End VWO Async SmartCode -->
+
+	   
+                                    <link rel="preload" as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1920x0-c-default.webp">
+                    
+        <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" hreflang="nl" href="https://treesforall.nl/groeifases-van-een-bos/" />
+<link rel="alternate" hreflang="en" href="https://treesforall.nl/en/growing-phases-of-a-forest/" />
+<link rel="alternate" hreflang="x-default" href="https://treesforall.nl/groeifases-van-een-bos/" />
+
+	<!-- This site is optimized with the Yoast SEO plugin v27.8 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>How a forest grows - Trees for All</title>
+<link data-rocket-prefetch href="https://survey.survicate.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://t.contentsquare.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://treesforall.piwik.pro" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://load.sst.treesforall.nl" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://sst.treesforall.nl" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://consent.cookiebot.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://treesforall.activehosted.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://checkjegesprek.lined-up.nl" rel="dns-prefetch"><link rel="preload" data-rocket-preload as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1920x0-c-default.webp" media="(min-width: 1440px)" fetchpriority="high"><link rel="preload" data-rocket-preload as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1800x0-c-default.webp" media="(min-width: 992px)" fetchpriority="high"><link rel="preload" data-rocket-preload as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1500x0-c-default.webp" media="(min-width: 768px)" fetchpriority="high">
+	<meta name="description" content="A forest is much more than a mere bunch of trees. But how does a forest develop into a forest? And what phases of growth does a forest go through?" />
+	<link rel="canonical" href="https://treesforall.nl/en/growing-phases-of-a-forest/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="How a forest grows - Trees for All" />
+	<meta property="og:description" content="A forest is much more than a mere bunch of trees. But how does a forest develop into a forest? And what phases of growth does a forest go through?" />
+	<meta property="og:url" content="https://treesforall.nl/en/growing-phases-of-a-forest/" />
+	<meta property="og:site_name" content="Trees for All" />
+	<meta property="article:published_time" content="2023-07-18T08:29:42+00:00" />
+	<meta property="article:modified_time" content="2023-07-18T12:15:55+00:00" />
+	<meta property="og:image" content="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661.jpg" />
+	<meta property="og:image:width" content="2048" />
+	<meta property="og:image:height" content="819" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Marlous ten Berge" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Marlous ten Berge" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="7 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#article","isPartOf":{"@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/"},"author":{"name":"Marlous ten Berge","@id":"https:\/\/treesforall.nl\/#\/schema\/person\/0b33029615e7fa83119e53c299411942"},"headline":"How a forest grows","datePublished":"2023-07-18T08:29:42+00:00","dateModified":"2023-07-18T12:15:55+00:00","mainEntityOfPage":{"@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/"},"wordCount":919,"commentCount":0,"image":{"@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#primaryimage"},"thumbnailUrl":"https:\/\/treesforall.nl\/app\/uploads\/2022\/03\/Bos-Nederland-Epe-e1719389547661.jpg","articleSection":["Background"],"inLanguage":"en-US","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#respond"]}]},{"@type":"WebPage","@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/","url":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/","name":"How a forest grows - Trees for All","isPartOf":{"@id":"https:\/\/treesforall.nl\/#website"},"primaryImageOfPage":{"@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#primaryimage"},"image":{"@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#primaryimage"},"thumbnailUrl":"https:\/\/treesforall.nl\/app\/uploads\/2022\/03\/Bos-Nederland-Epe-e1719389547661.jpg","datePublished":"2023-07-18T08:29:42+00:00","dateModified":"2023-07-18T12:15:55+00:00","author":{"@id":"https:\/\/treesforall.nl\/#\/schema\/person\/0b33029615e7fa83119e53c299411942"},"description":"A forest is much more than a mere bunch of trees. But how does a forest develop into a forest? And what phases of growth does a forest go through?","breadcrumb":{"@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#primaryimage","url":"https:\/\/treesforall.nl\/app\/uploads\/2022\/03\/Bos-Nederland-Epe-e1719389547661.jpg","contentUrl":"https:\/\/treesforall.nl\/app\/uploads\/2022\/03\/Bos-Nederland-Epe-e1719389547661.jpg","width":2048,"height":819,"caption":"bos-epe"},{"@type":"BreadcrumbList","@id":"https:\/\/treesforall.nl\/en\/growing-phases-of-a-forest\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/treesforall.nl\/en\/"},{"@type":"ListItem","position":2,"name":"News","item":"https:\/\/treesforall.nl\/en\/news\/"},{"@type":"ListItem","position":3,"name":"How a forest grows"}]},{"@type":"WebSite","@id":"https:\/\/treesforall.nl\/#website","url":"https:\/\/treesforall.nl\/","name":"Trees for All","description":"Bomen planten en CO2 compenseren vanaf € 10","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/treesforall.nl\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Person","@id":"https:\/\/treesforall.nl\/#\/schema\/person\/0b33029615e7fa83119e53c299411942","name":"Marlous ten Berge","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/secure.gravatar.com\/avatar\/86d4223817cc0c74cb78d3cc1ac8506ab98e599db9829f4e601d5b16e8f702a8?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/86d4223817cc0c74cb78d3cc1ac8506ab98e599db9829f4e601d5b16e8f702a8?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/86d4223817cc0c74cb78d3cc1ac8506ab98e599db9829f4e601d5b16e8f702a8?s=96&d=mm&r=g","caption":"Marlous ten Berge"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//treesforall.activehosted.com' />
+
+<link rel="alternate" type="application/rss+xml" title="Trees for All &raquo; How a forest grows Comments Feed" href="https://treesforall.nl/en/growing-phases-of-a-forest/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://treesforall.nl/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftreesforall.nl%2Fen%2Fgrowing-phases-of-a-forest%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://treesforall.nl/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftreesforall.nl%2Fen%2Fgrowing-phases-of-a-forest%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='g2p-animate-wow-css' href='https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/addons/wow-js/css/libs/animate.css?ver=1781709980' media='all' />
+<link rel='stylesheet' id='g2p-bootstrap-grid.min-css' href='https://treesforall.nl/app/themes/treesforall/static/css/bootstrap-grid.min.css?ver=1.101.20' media='all' />
+<link data-minify="1" rel='stylesheet' id='g2p-bootstrap-build-css' href='https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/css/bootstrap-build.css?ver=1781709980' media='all' />
+<link data-minify="1" rel='stylesheet' id='g2p-style-custom-css' href='https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/css/style.css?ver=1781709980' media='all' />
+<link data-minify="1" rel='stylesheet' id='g2p-funnel-css' href='https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/css/partials/funnel.css?ver=1781709980' media='all' />
+<link data-minify="1" rel='stylesheet' id='g2p-dragging-floating-images-css' href='https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/css/partials/dragging-floating-image.css?ver=1781709980' media='all' />
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://treesforall.nl/wp/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:#5a5a5a40;border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto #5a5a5a40;outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:#5a5a5a40;border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://treesforall.nl/wp/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://treesforall.nl/wp/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:1.25em 2.375em}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:break-word}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+/*# sourceURL=https://treesforall.nl/wp/wp-includes/blocks/columns/style.min.css */
+</style>
+<style id="wp-block-spacer-inline-css">
+.wp-block-spacer{clear:both}
+/*# sourceURL=https://treesforall.nl/wp/wp-includes/blocks/spacer/style.min.css */
+</style>
+
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--alternative: #C9C3C366;--wp--preset--color--alternative-normal: #C9C3C3;--wp--preset--color--primary: #307BE6;--wp--preset--color--secondary: #24B964;--wp--preset--color--tertiary: #FF9031;--wp--preset--color--shadow: #00000016;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--intro-text: 18px;--wp--preset--font-size--small-text: 15px;--wp--preset--font-size--block-title-small: 20px;--wp--preset--font-size--block-title: 40px;--wp--preset--font-size--block-title-3: 30px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-alternative-color{color: var(--wp--preset--color--alternative) !important;}.has-alternative-normal-color{color: var(--wp--preset--color--alternative-normal) !important;}.has-primary-color{color: var(--wp--preset--color--primary) !important;}.has-secondary-color{color: var(--wp--preset--color--secondary) !important;}.has-tertiary-color{color: var(--wp--preset--color--tertiary) !important;}.has-shadow-color{color: var(--wp--preset--color--shadow) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-alternative-background-color{background-color: var(--wp--preset--color--alternative) !important;}.has-alternative-normal-background-color{background-color: var(--wp--preset--color--alternative-normal) !important;}.has-primary-background-color{background-color: var(--wp--preset--color--primary) !important;}.has-secondary-background-color{background-color: var(--wp--preset--color--secondary) !important;}.has-tertiary-background-color{background-color: var(--wp--preset--color--tertiary) !important;}.has-shadow-background-color{background-color: var(--wp--preset--color--shadow) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-alternative-border-color{border-color: var(--wp--preset--color--alternative) !important;}.has-alternative-normal-border-color{border-color: var(--wp--preset--color--alternative-normal) !important;}.has-primary-border-color{border-color: var(--wp--preset--color--primary) !important;}.has-secondary-border-color{border-color: var(--wp--preset--color--secondary) !important;}.has-tertiary-border-color{border-color: var(--wp--preset--color--tertiary) !important;}.has-shadow-border-color{border-color: var(--wp--preset--color--shadow) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-intro-text-font-size{font-size: var(--wp--preset--font-size--intro-text) !important;}.has-small-text-font-size{font-size: var(--wp--preset--font-size--small-text) !important;}.has-block-title-small-font-size{font-size: var(--wp--preset--font-size--block-title-small) !important;}.has-block-title-font-size{font-size: var(--wp--preset--font-size--block-title) !important;}.has-block-title-3-font-size{font-size: var(--wp--preset--font-size--block-title-3) !important;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<style id="rocket-lazyload-inline-css">
+.rll-youtube-player{position:relative;padding-bottom:56.23%;height:0;overflow:hidden;max-width:100%;}.rll-youtube-player:focus-within{outline: 2px solid currentColor;outline-offset: 5px;}.rll-youtube-player iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:100;background:0 0}.rll-youtube-player img{bottom:0;display:block;left:0;margin:auto;max-width:100%;width:100%;position:absolute;right:0;top:0;border:none;height:auto;-webkit-transition:.4s all;-moz-transition:.4s all;transition:.4s all}.rll-youtube-player img:hover{-webkit-filter:brightness(75%)}.rll-youtube-player .play{height:100%;width:100%;left:0;top:0;position:absolute;background:url(https://treesforall.nl/app/plugins/wp-rocket/assets/img/youtube.png) no-repeat center;background-color: transparent !important;cursor:pointer;border:none;}
+/*# sourceURL=rocket-lazyload-inline-css */
+</style>
+<script id="jquery-core-js" src="https://treesforall.nl/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" data-rocket-defer defer></script>
+<script id="jquery-migrate-js" src="https://treesforall.nl/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" data-rocket-defer defer></script>
+<script id="gform_json-js" defer='defer' src="https://treesforall.nl/app/plugins/gravityforms/js/jquery.json.min.js?ver=2.10.3"></script>
+<script id="gform_gravityforms-js-extra">
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://treesforall.nl/app/plugins/gravityforms","number_formats":[],"spinnerUrl":"https://treesforall.nl/app/plugins/gravityforms/images/spinner.svg","version_hash":"17d955b50163834ce85ab36de4bfa577","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+var gform_i18n = {"datepicker":{"days":{"monday":"Mo","tuesday":"Tu","wednesday":"We","thursday":"Th","friday":"Fr","saturday":"Sa","sunday":"Su"},"months":{"january":"January","february":"February","march":"March","april":"April","may":"May","june":"June","july":"July","august":"August","september":"September","october":"October","november":"November","december":"December"},"firstDay":1,"iconText":"Select date"}};
+var gf_legacy_multi = {"6":""};
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://treesforall.nl/app/plugins/gravityforms/images"}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://treesforall.nl/app/plugins/gravityforms/js/gravityforms.min.js?ver=2.10.3"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://treesforall.nl/app/plugins/gravityforms/assets/js/dist/utils.min.js?ver=3f278756f0a3032bed328ff6a9f6c01d"></script>
+<script id="wpml-cookie-js-extra">
+var wpml_cookies = {"wp-wpml_current_language":{"value":"en","expires":1,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"en","expires":1,"path":"/"}};
+//# sourceURL=wpml-cookie-js-extra
+</script>
+<script data-minify="1" data-wp-strategy="defer" defer id="wpml-cookie-js" src="https://treesforall.nl/app/cache/min/1/app/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=1781709980"></script>
+<script data-wp-strategy="defer" defer id="g2p-wow-js" src="https://treesforall.nl/app/themes/treesforall/static/addons/wow-js/dist/wow.min.js?ver=1.5.0"></script>
+<script data-minify="1" data-wp-strategy="defer" defer id="g2p-nav-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/nav.js?ver=1781709980"></script>
+<script id="g2p-script-js-extra">
+var script_localized = {"ajaxurl":"https://treesforall.nl/wp/wp-admin/admin-ajax.php","inc":"https://treesforall.nl/app/themes/treesforall/inc/","images":"https://treesforall.nl/app/themes/treesforall/static/images/"};
+//# sourceURL=g2p-script-js-extra
+</script>
+<script data-minify="1" data-wp-strategy="defer" defer id="g2p-script-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/script.js?ver=1781709980"></script>
+<script data-minify="1" data-wp-strategy="defer" defer id="g2p-smooth-scroll-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/smooth-scroll.js?ver=1781709980"></script>
+<script data-minify="1" data-wp-strategy="defer" defer id="g2p-forms-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/forms.js?ver=1781709980"></script>
+<script data-minify="1" data-wp-strategy="defer" defer id="g2p-datalayer-nav-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/datalayer-nav.js?ver=1781709980"></script>
+<script data-minify="1" data-wp-strategy="defer" defer id="g2p-postal-code-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/postalCode.js?ver=1781709980"></script>
+<script data-minify="1" data-wp-strategy="defer" defer id="g2p-gform-split-date-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/gform-split-date.js?ver=1781709980"></script>
+<script data-wp-strategy="defer" defer id="g2p-active-campaign-js" src="https://treesforall.activehosted.com/f/embed.php?id=3&#038;ver=1.101.20"></script>
+<link rel="https://api.w.org/" href="https://treesforall.nl/en/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://treesforall.nl/en/wp-json/wp/v2/posts/47197" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://treesforall.nl/wp/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://treesforall.nl/en/?p=47197' />
+<meta name="generator" content="WPML ver:4.9.4 stt:37,1;" />
+
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src="https://load.sst.treesforall.nl/giebyubrh.js?"+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','5DrCwIT=aWQ9R1RNLVROTDhYOFo%3D&amp;apiKey=30f21a37');</script>
+		<!-- End Google Tag Manager -->
+		<link rel="icon" href="https://treesforall.nl/app/uploads/2026/06/cropped-LOGO-TFA-2-e1781708952660-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://treesforall.nl/app/uploads/2026/06/cropped-LOGO-TFA-2-e1781708952660-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://treesforall.nl/app/uploads/2026/06/cropped-LOGO-TFA-2-e1781708952660-180x180.png" />
+<meta name="msapplication-TileImage" content="https://treesforall.nl/app/uploads/2026/06/cropped-LOGO-TFA-2-e1781708952660-270x270.png" />
+<style id="wp-custom-css">
+@media screen and (min-width: 1280px) {
+  #CybotCookiebotDialogPoweredbyCybot svg {
+    display: none !important;
+  }
+}
+
+</style>
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>
+    <link data-minify="1" rel='stylesheet' id='g2p-tiny-slider-css' href='https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/addons/tiny-slider/tiny-slider.css?ver=1781709980' media='all' />
+<link data-minify="1" rel='stylesheet' id='g2p-slider-css' href='https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/css/gutenberg/slider.css?ver=1781709983' media='all' />
+<style id="core-block-supports-inline-css">
+.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+
+<style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><meta name="generator" content="WP Rocket 3.20.6.1" data-wpr-features="wpr_defer_js wpr_minify_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_minify_css wpr_preload_links wpr_desktop" /></head>
+    <body class="wp-singular post-template-default single single-post postid-47197 single-format-standard wp-theme-treesforall">
+
+                    <header id="top"  >
+
+    <div  class="language-notification">
+        Je bent nu op de Engelse pagina. Wil je naar de Nederlandse pagina? Klik dan <a href="https://treesforall.nl/groeifases-van-een-bos/">hier</a>.
+    </div>
+
+    <div  class="header-inner">
+        
+            <div  class="container">
+                <div  class="row">
+                    
+    <div class="col-4 col-md-2 logo-col">
+        <a href="https://treesforall.nl/en/" class="logo">
+                            <img src="https://treesforall.nl/app/uploads/2021/08/trees-for-all_logo_2021-1.svg" alt="Trees for All" title="trees-for-all_logo_2021" width="137" height="173" class="no-lazy"/>
+                    </a>
+    </div>                    <div class="col-8 col-md-10">
+                        <div class="menu-button">
+                                                            <a href="/en/plant-a-tree/" target="_self" class="button tertiary">Donate</a>
+                                                        <div class="nav-toggle">
+                                <span></span>
+                            </div>
+                        </div>
+                        <nav class="header-nav">
+                            <div class="menu">
+                                        
+<ul>
+    
+                                                                        <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11658 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/join-us/" class="toggle-button">Join us</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>Join us</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-28273">
+                <a target="" href="https://treesforall.nl/en/plant-a-tree/"  data-subcategory="Join us">Plant a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11663">
+                <a target="" href="https://treesforall.nl/en/gift-a-tree/"  data-subcategory="Join us">Gift a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11755">
+                <a target="" href="https://treesforall.nl/en/offset-carbon-emissions/"  data-subcategory="Join us">Offset your carbon emissions</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-78147">
+                <a target="" href="https://treesforall.nl/en/become-a-donor/"  data-subcategory="Join us">Become a donor</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-41326">
+                <a target="" href="https://treesforall.nl/en/regular-donation/"  data-subcategory="Join us">Make a regular donation</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11754">
+                <a target="" href="https://treesforall.nl/en/legacy/"  data-subcategory="Join us">Bequest to Trees for All</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11756">
+                <a target="" href="https://treesforall.nl/en/support-trees-for-all/"  data-subcategory="Join us">Support Trees for All</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11750 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/for-businesses/" class="toggle-button">For businesses</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>For businesses</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-27787">
+                <a target="" href="https://treesforall.nl/en/for-businesses/plant-a-tree/"  data-subcategory="For businesses">Plant a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-19634">
+                <a target="" href="https://treesforall.nl/en/for-businesses/gift-a-tree-for-businesses/"  data-subcategory="For businesses">Gift a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-24207">
+                <a target="" href="https://treesforall.nl/en/for-businesses/become-a-partner/"  data-subcategory="For businesses">Become a partner</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-24223">
+                <a target="" href="https://treesforall.nl/en/for-businesses/offset-carbon-emissions/"  data-subcategory="For businesses">Offset your carbon emissions</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11906">
+                <a target="" href="https://treesforall.nl/en/for-businesses/corporate-donation/"  data-subcategory="For businesses">Corporate donation</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11907">
+                <a target="" href="https://treesforall.nl/en/partnerships/"  data-subcategory="For businesses">Our partners</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10380 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/projects/" class="toggle-button">Our projects</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>Our projects</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-12914">
+                <a target="" href="https://treesforall.nl/en/projects/#current-project"  data-subcategory="Our projects">Current projects</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-13652">
+                <a target="" href="https://treesforall.nl/en/projects/#afgerond-project-en"  data-subcategory="Our projects">Completed projects</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10315 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/about-us/" class="toggle-button">About us</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>About us</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11909">
+                <a target="" href="https://treesforall.nl/en/about-us/"  data-subcategory="About us">About us</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-44295">
+                <a target="" href="https://treesforall.nl/en/our-approach/"  data-subcategory="About us">Our approach</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11910">
+                <a target="" href="https://treesforall.nl/en/about-us/team/"  data-subcategory="About us">Team</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11911">
+                <a target="" href="https://treesforall.nl/en/about-us/ambassadors/"  data-subcategory="About us">Our ambassadors</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10317">
+                <a target="" href="https://treesforall.nl/en/about-us/annual-reports/"  data-subcategory="About us">Annual reports and statutes</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10316">
+                <a target="" href="https://treesforall.nl/en/about-us/careers/"  data-subcategory="About us">Jobs at Trees for All</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11908">
+                <a target="" href="https://treesforall.nl/en/about-us/frequently-asked-questions/"  data-subcategory="About us">Frequently asked questions</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page current_page_parent current-menu-item menu-item-10383 current-menu-item">
+                <a target="" href="https://treesforall.nl/en/news/"  data-subcategory="About us">News</a>
+                                            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11912 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/contact/" class="toggle-button">Contact</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>Contact</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-41266">
+                <a target="" href="https://treesforall.nl/en/contact/"  data-subcategory="Contact">Contact</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-41267">
+                <a target="" href="https://treesforall.nl/en/about-us/frequently-asked-questions/"  data-subcategory="Contact">Frequently asked questions</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+            
+
+                        <li class="menu-item-is-cta menu-item">
+                <a href="/en/plant-a-tree/" target="_self">Donate</a>
+            </li>
+                <li class="languages menu-item-has-children">
+    <ul>
+                    <li class="langauges-item">
+                <a href="https://treesforall.nl/en/growing-phases-of-a-forest/" class="active">
+                    en
+                </a>
+            </li>
+                    <li class="langauges-item">
+                <a href="https://treesforall.nl/groeifases-van-een-bos/">
+                    nl
+                </a>
+            </li>
+            </ul>
+</li>        <li><button class="toggle-search-form" name="Zoeken">
+    <span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19">
+    <path id="search-regular" d="M18.869,17.4l-4.5-4.5a.44.44,0,0,0-.315-.13h-.49a7.717,7.717,0,1,0-.794.794v.49a.456.456,0,0,0,.13.315l4.5,4.5a.446.446,0,0,0,.631,0l.839-.839A.446.446,0,0,0,18.869,17.4ZM7.718,13.656a5.937,5.937,0,1,1,5.937-5.937A5.936,5.936,0,0,1,7.718,13.656Z" fill="#3a4147"/>
+</svg>    </span>
+</button></li>
+        </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <div  id="search-form-container">
+    <div  class="container">
+        <div  class="row">
+            <div class="col-12">
+
+                <form action="https://treesforall.nl/en/" method="get">
+
+                    <label>
+                        <input type="text" class="" name="s" value="" placeholder="Type here your search tags...">
+                    </label>
+                    <button type="submit" aria-label="Type here your search tags..."><img class="no-lazy" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2022%2022'%3E%3C/svg%3E" alt="" width="22" height="22" data-lazy-src="https://treesforall.nl/app/themes/treesforall/static/images/icons/search-regular.svg"><noscript><img class="no-lazy" src="https://treesforall.nl/app/themes/treesforall/static/images/icons/search-regular.svg" alt="" width="22" height="22"></noscript></button>
+                </form>
+
+                <span id="close" class="close-search-trigger">
+                    <img class="no-lazy" src="https://treesforall.nl/app/themes/treesforall/static/images/icons/close.svg" alt="" width="35" height="35">
+                </span>
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="search-form-overlay close-search-trigger"></div>
+
+</div>
+            </div>
+</header>
+        
+        <main >
+                                            <link rel="preload" as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1920x0-c-default.webp" media="(min-width: 1440px)">
+    <link rel="preload" as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1800x0-c-default.webp" media="(min-width: 992px)">
+    <link rel="preload" as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1500x0-c-default.webp" media="(min-width: 768px)">
+            <link rel="preload" as="image" href="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-0x1400-c-default.webp" media="(max-width: 768px)">
+    
+<style>
+    @media screen and (min-width: 768px) {
+        .hero-image img {
+            object-position: center 50%;
+        }
+    }
+    @media screen and (max-width: 768px) {
+        .hero-image img {
+            object-position: center 50%;
+        }
+    }
+    @media screen and (min-width: 992px) {
+        .hero-image img {
+            object-position: center 50%;
+        }
+    }
+</style>
+
+<div  id="hero">
+            <picture class="hero-image">
+            <source media="(min-width: 1440px)" srcset="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1920x0-c-default.webp" alt="bos-epe" title="panoramicviewofsunshiningthroughvibrantgreenleavesin">
+            <source media="(min-width: 992px)" srcset="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1800x0-c-default.webp" alt="bos-epe" title="panoramicviewofsunshiningthroughvibrantgreenleavesin">
+                            <source media="(min-width: 768px)" srcset="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-1500x0-c-default.webp" alt="bos-epe" title="panoramicviewofsunshiningthroughvibrantgreenleavesin">
+                <img data-no-lazy="" fetchpriority="high" class="no-lazy" decoding="async" src="https://treesforall.nl/app/uploads/2022/03/Bos-Nederland-Epe-e1719389547661-0x1400-c-default.webp" alt="bos-epe" title="panoramicviewofsunshiningthroughvibrantgreenleavesin">
+                    </picture>
+    
+    
+            <div  class="hero-content">
+                        <div  class="container">
+                <div class="row">
+                    <article class="col-12 col-md-10 col-lg-8">
+
+                                                    <div class="button-container button-container--before wow fadeInUp">
+                                                                    <a href="https://treesforall.nl/en/news/"
+                                       class="link standard arrow-reverse"><span>All news items</span></a>
+                                                            </div>
+                                                                            <h1 class="wow fadeInDown">How a forest grows: the different phases of growth explained</h1>
+                        
+                                                    <div class="description wow fadeInDown"><p>18 July 2023</p>
+</div>
+                        
+                        
+                    </article>
+                </div>
+            </div>
+                    </div>
+    </div>
+
+                                                    
+    <div  class="gutenberg">
+        
+<div  class="wp-block-g2p-wrapper"><div  class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading">Growing phases of a forest</h2>
+
+
+
+<p class="wp-block-paragraph">A forest grows in phases. After planting, it takes several decades for a forest to fully develop. And still much later can we speak of a full-grown forest, in which trees, plants, animals, fungi and micro-organisms live optimally together. In the meantime, a lot is going in a forest.</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading">Competition among trees</h2>
+
+
+
+<p class="wp-block-paragraph">Trees grow annually. Their trunks and branches grow steadily longer and thicker. But a patch only offers a limited amount of space to grow in, which gives rise to competition among trees. They battle for space and light.</p>
+
+
+
+<p class="wp-block-paragraph">Fast-growing species, such as birch and trembling poplar will soon outgrow other trees and bushes. Species which thrive in shade, such as beech and lime tree, bide their time and for that reason grow more slowly. In the course of the years the fast-growing species make more and more space for shade-loving ones. Thus, a varied and layered forest is created.</p>
+
+
+
+<p class="wp-block-paragraph">The growing phases of a forest basically go as follows:</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+            
+    <section class="wp-acf-block block-images-resize">
+        <picture>
+                            <source media="(min-width: 991px)" data-lazy-srcset="https://treesforall.nl/app/uploads/2023/02/Bos_EN_web@3x.png" alt="how-a-forest-grows-web" title="bos_en_web3x">
+                <source media="(min-width: 575px)" data-lazy-srcset="https://treesforall.nl/app/uploads/2023/02/Bos_EN_Tab@3x.png" alt="how-a-forest-grows-tab" title="bos_en_tab3x">
+                <img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="How-a-forest-grows-mob" title="bos_en_mob3x" data-lazy-src="https://treesforall.nl/app/uploads/2023/02/Bos_EN_Mob@3x.png"><noscript><img decoding="async" loading="lazy" src="https://treesforall.nl/app/uploads/2023/02/Bos_EN_Mob@3x.png" alt="How-a-forest-grows-mob" title="bos_en_mob3x"></noscript>
+                    </picture>
+    </section>
+
+</div></div></div></div>
+
+
+
+<div  class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h2 class="wp-block-heading">Phase 1: Afforestation</h2>
+
+
+
+<p class="wp-block-paragraph">The very first phase of the forests we plant, is afforestation. Trees and bushes at that moment are no more than ‘sprigs’, but in spite of that, they already attract various animals, butterflies and small mammals, such as mice and rabbits..</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image aligncenter size-large is-resized"><img fetchpriority="high" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20512'%3E%3C/svg%3E" alt="Bomen planten Noord-Brabant" class="wp-image-27920" width="768" height="512" data-lazy-srcset="https://treesforall.nl/app/uploads/2022/04/275A1122-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/04/275A1122-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/04/275A1122-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/04/275A1122-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/04/275A1122-2048x1365.jpg 2048w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2022/04/275A1122-1024x683.jpg" /><noscript><img fetchpriority="high" decoding="async" src="https://treesforall.nl/app/uploads/2022/04/275A1122-1024x683.jpg" alt="Bomen planten Noord-Brabant" class="wp-image-27920" width="768" height="512" srcset="https://treesforall.nl/app/uploads/2022/04/275A1122-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/04/275A1122-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/04/275A1122-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/04/275A1122-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/04/275A1122-2048x1365.jpg 2048w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">During this first phase the baby trees and bushes have to compete against growing herbs and grasses, such as brambles, nettles, thistles and catchweed. In case the competition is too fierce, forest management will mow grasses and herbs, in order to enable trees to grow freely.</p>
+
+
+
+<p class="wp-block-paragraph">Not all young trees will catch on, and this is normal. Generally speaking, more than enough trees will survive. Should it be necessary, the lost species of trees will be supplied. This is known as refill.</p>
+</div></div></div></div>
+
+
+
+<div  class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image aligncenter size-large is-resized"><img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20512'%3E%3C/svg%3E" alt="Aanplant Drenthe" class="wp-image-32464" width="768" height="512" data-lazy-srcset="https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64.jpg 2048w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-1024x683.jpg" /><noscript><img decoding="async" src="https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-1024x683.jpg" alt="Aanplant Drenthe" class="wp-image-32464" width="768" height="512" srcset="https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/Boomplantdag-Drenthe-SBB-25-maart-EF-64.jpg 2048w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+</div>
+</div>
+</div></div></div></div>
+
+
+
+<div  class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h2 class="wp-block-heading">Phase 2: 0 &#8211; 10 years  </h2>
+
+
+
+<p class="wp-block-paragraph">When a forest is roughly 10 years old, it may be called a young forest. In the years leading up to this, the trees slowly outgrow herbs and grasses. They vie with each other, because they all want to grow towards the light as soon as possible. This explains why so many thin, high trunks can be seen in the forest. </p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image aligncenter size-large is-resized"><img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20512'%3E%3C/svg%3E" alt="hollandse-hout-jonge-bomen" class="wp-image-9972" width="768" height="512" data-lazy-srcset="https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-300x200.jpg 300w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-768x512.jpg 768w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-1170x780.jpg 1170w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2.jpg 1278w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-1024x683.jpg" /><noscript><img decoding="async" src="https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-1024x683.jpg" alt="hollandse-hout-jonge-bomen" class="wp-image-9972" width="768" height="512" srcset="https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-300x200.jpg 300w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-768x512.jpg 768w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2-1170x780.jpg 1170w, https://treesforall.nl/app/uploads/2021/10/Jonge-bomen-in-het-Hollandse-Hout-2.jpg 1278w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">In this phase, various kinds of animals may already be seen in the young forest, such as songbirds, butterflies, insects, deer and foxes. Some aftercare is important and trees may have to be refilled. It may also be necessary to protect young plantings from the gnawing of wild animals.</p>
+</div></div></div></div>
+
+
+
+<div  class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image aligncenter size-large is-resized"><img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20512'%3E%3C/svg%3E" alt="Bieslandse-bos-jonge-boompjes" class="wp-image-9621" width="768" height="512" data-lazy-srcset="https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1024x682.jpg 1024w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-300x200.jpg 300w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-768x512.jpg 768w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1170x780.jpg 1170w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878.jpg 1800w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1024x682.jpg" /><noscript><img decoding="async" src="https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1024x682.jpg" alt="Bieslandse-bos-jonge-boompjes" class="wp-image-9621" width="768" height="512" srcset="https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1024x682.jpg 1024w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-300x200.jpg 300w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-768x512.jpg 768w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878-1170x780.jpg 1170w, https://treesforall.nl/app/uploads/2021/10/MS__V6A0878.jpg 1800w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+</div>
+</div>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h2 class="wp-block-heading">Fase 3: 10 &#8211; 40 years</h2>
+
+
+
+<p class="wp-block-paragraph">Hurray, the afforestation has been successful! From this phase onward, trees will continue to grow, both in height and width. Because the foliage grows denser end denser, the herbs and grasses which need a lot of light will diminish.</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image aligncenter size-large is-resized"><img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20512'%3E%3C/svg%3E" alt="" class="wp-image-29313" width="768" height="512" data-lazy-srcset="https://treesforall.nl/app/uploads/2022/05/Boomkruinen-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-2048x1365.jpg 2048w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2022/05/Boomkruinen-1024x683.jpg" /><noscript><img decoding="async" src="https://treesforall.nl/app/uploads/2022/05/Boomkruinen-1024x683.jpg" alt="" class="wp-image-29313" width="768" height="512" srcset="https://treesforall.nl/app/uploads/2022/05/Boomkruinen-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/05/Boomkruinen-2048x1365.jpg 2048w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">Meanwhile, the first trees will die back, because they are ‘competed away’. This is normal. It creates space for other trees to keep growing. The forest management monitor the composition of the trees, so that a varied forest remains. And the number of animals in the forest? This will continue to increase. You might chance to run into wild boar, roe, woodpecker and marten in the forest.</p>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image aligncenter size-large is-resized"><img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20509'%3E%3C/svg%3E" alt="specht" class="wp-image-32452" width="768" height="509" data-lazy-srcset="https://treesforall.nl/app/uploads/2022/08/specht2-1024x679.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/specht2-300x199.jpg 300w, https://treesforall.nl/app/uploads/2022/08/specht2-768x510.jpg 768w, https://treesforall.nl/app/uploads/2022/08/specht2-1536x1019.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/specht2.jpg 1920w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2022/08/specht2-1024x679.jpg" /><noscript><img decoding="async" src="https://treesforall.nl/app/uploads/2022/08/specht2-1024x679.jpg" alt="specht" class="wp-image-32452" width="768" height="509" srcset="https://treesforall.nl/app/uploads/2022/08/specht2-1024x679.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/specht2-300x199.jpg 300w, https://treesforall.nl/app/uploads/2022/08/specht2-768x510.jpg 768w, https://treesforall.nl/app/uploads/2022/08/specht2-1536x1019.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/specht2.jpg 1920w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+</div>
+</div>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h2 class="wp-block-heading">Phase 4: 40 &#8211; 100 years (and longer)</h2>
+
+
+
+<p class="wp-block-paragraph">Only after at least 40 to 60 years does a forest grow into adulthood. By then, even a new generation of young trees springs up in the lower layers! The trees are of various heights. Thanks to this layered structure more light can enter the forest. this enables mosses, herbs and bushes in the lower layers of the forest to develop further. Also, all sorts of animals live in the forest, such as tawny owl, squirrel, bat and stag beetle.</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image aligncenter size-large is-resized"><img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20521'%3E%3C/svg%3E" alt="bos" class="wp-image-32468" width="768" height="521" data-lazy-srcset="https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256.jpg 2515w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-300x204.jpg 300w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-1024x695.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-768x522.jpg 768w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-1536x1043.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-2048x1391.jpg 2048w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256.jpg" /><noscript><img decoding="async" src="https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256.jpg" alt="bos" class="wp-image-32468" width="768" height="521" srcset="https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256.jpg 2515w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-300x204.jpg 300w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-1024x695.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-768x522.jpg 768w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-1536x1043.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/shutterstock_148066625-scaled-e1661507494256-2048x1391.jpg 2048w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">In this phase, only the strongest and most vital trees have survived. The trees that have died back, however, are equally important for a healthy forest. the dead wood is a perfect habitat for insects, wood lice, fungi, bacteria and springtails. And they, in turn, contribute to a healthy and fertile soil. In short, life and death are equal parts of a healthy forest floor.</p>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image aligncenter size-large is-resized"><img decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%20512'%3E%3C/svg%3E" alt="dood hout" class="wp-image-32470" width="768" height="512" data-lazy-srcset="https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920.jpg 1920w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-1024x683.jpg" /><noscript><img decoding="async" src="https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-1024x683.jpg" alt="dood hout" class="wp-image-32470" width="768" height="512" srcset="https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-1024x683.jpg 1024w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-300x200.jpg 300w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-768x512.jpg 768w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920-1536x1024.jpg 1536w, https://treesforall.nl/app/uploads/2022/08/mushrooms-g895ee3ff7_1920.jpg 1920w" sizes="(max-width: 768px) 100vw, 768px" /></noscript></figure>
+</div>
+</div>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper  has-primary-background-color"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading has-white-color has-text-color">What makes a forest into a forest?</h2>
+
+
+
+<p class="has-white-color has-text-color wp-block-paragraph">Officially a forest is called such when at least 1,000 m<sup>2</sup> of ground are covered with trees. However, a forest is much more than just trees. It is a complete ecosystem, in which trees, plants, animals, fungi and micro-organisms live together and depend on each other.</p>
+
+
+
+<p class="has-white-color has-text-color wp-block-paragraph">The trees in a forest connect surface and subsoil. Among other things, a tree provides the soil with nutrients. Organisms in the soil help the tree’s roots to absorb water and minerals. The roots in turn contribute to healthy soil.</p>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h2 class="wp-block-heading">The various layers in a forest</h2>
+
+
+
+<p class="wp-block-paragraph">A mature forest consists of various layers. At all heights light, temperature and humidity differ. This creates circumstances in which specific plants, animals, fungi and micro-organisms prosper. A forest consists of these layers:</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h3 class="wp-block-heading">1. The forest floor</h3>
+
+
+
+<p class="wp-block-paragraph">The bottom layer is the forest floor. Here perennials and herbs are found, e.g. wood anemone. Besides, all sorts of micro-organisms feel at home on the forest floor, such as bacteria and fungi and numerous animals can be seen moving around: rabbit, deer and wild boar, to mention a few.</p>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">    <section class="wp-acf-block block-slider ">
+
+        <div class="slider">
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/05/mali-maeder-roots-scaled-1440x0-c-default.jpg" alt="boom-stam" title="mali-maeder-roots" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/08/schimmels-1440x0-c-default.jpg" alt="schimmels" title="schimmels" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/08/wood-anemones-g58f60f857_1920-e1661503950491-1440x0-c-default.jpg" alt="bosanemoon" title="wood-anemones-g58f60f857_1920" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                    </div>
+    </section>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h3 class="wp-block-heading">2. The bush layer</h3>
+
+
+
+<p class="wp-block-paragraph">The next layer is the bush layer, which harbors low trees and bushes, such as mountain ash, holly, alder buckthorn and sloe. These attract various insects and birds: butterflies, thrushes and woodpeckers.</p>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">    <section class="wp-acf-block block-slider ">
+
+        <div class="slider">
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/08/shutterstock_409881526-scaled-1440x0-c-default.jpg" alt="Nederlands bos" title="Spring,Forest,In,The,Netherlands" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/08/kneu-1440x0-c-default.jpg" alt="kneu" title="kneu" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/08/lijsterbes-1-1440x0-c-default.jpg" alt="Lijsterbes" title="lijsterbes" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/08/liguster-1440x0-c-default.jpg" alt="liguster" title="liguster" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                    </div>
+    </section>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h3 class="wp-block-heading">3. The crown layer</h3>
+
+
+
+<p class="wp-block-paragraph">The top layer is the crown layer. It consists of taller types of trees: e.g. beech, oak and fir. Here you will see animals such as owls, squirrels and bats.</p>
+</div></div></div></div>
+
+
+
+<div data-wpr-lazyrender="1" class="wp-block-g2p-wrapper"><div class="container"><div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-8">
+<h3 class="wp-block-heading"> </h3>
+
+
+    <section class="wp-acf-block block-slider ">
+
+        <div class="slider">
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/03/eekhoorn-met-walnoot-1440x0-c-default.jpg" alt="" title="eekhoorn met walnoot" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/05/Waalse-bos-luchtfoto-1440x0-c-default.jpg" alt="waalse-bos" title="Waalse bos luchtfoto" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/05/Boomkruinen-scaled-1440x0-c-default.jpg" alt="boomkruinen" title="Boomkruinen" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                            <div class="slide">
+                    <figure>
+                                                    <img data-src="https://treesforall.nl/app/uploads/2022/08/cute-surprised-western-screech-owl-perched-tree-branch-with-green-leaves-forest-scaled-1440x0-c-default.jpg" alt="uil" title="Cute surprised western screech owl perched on a tree branch with green leaves in the forest" class="tns-lazy" />
+                                                                    </figure>
+                </div>
+                    </div>
+    </section>
+</div></div></div></div>
+
+    </div>
+
+        <div data-wpr-lazyrender="1" class="col-12 single-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 text-center text-md-left d-md-flex align-items-center">
+                                    </div>
+                <div class="col-12 col-md-6 text-center text-md-right">
+                                    </div>
+            </div>
+        </div>
+    </div>
+            </main>
+
+        <footer data-wpr-lazyrender="1" id="bottom">
+                            			<div  class="container-fluid newsletter">
+			<div class="container">
+				<div class="row">
+					<div class="col-12">
+						<div class="newsletter-info">
+							<h2>Subscribe to our newsletter!</h2>
+<p>Stay informed about our projects, results and the latest developments. Our newsletter is available in Dutch only.</p>
+
+                <div class='gf_browser_unknown gform_wrapper gravity-theme gform-theme--no-framework newsletter_wrapper' data-form-theme='gravity-theme' data-form-index='0' id='gform_wrapper_6' ><div id='gf_6' class='gform_anchor' tabindex='-1'></div>
+                        <div class='gform_heading'>
+							<p class='gform_required_legend'>&quot;<span class="gfield_required gfield_required_asterisk">*</span>&quot; indicates required fields</p>
+                        </div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_6' id='gform_6' class='newsletter' action='/en/growing-phases-of-a-forest/#gf_6' data-formid='6' novalidate>					<div style="display: none !important;" class="akismet-fields-container gf_invisible" data-prefix="ak_">
+						<label>&#916;<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label>
+						<input type="hidden" id="ak_js_1" name="ak_js" value="96" />
+						<script>
+document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );
+</script>
+
+					</div>
+                        <div class='gform-body gform_body'><div id='gform_fields_6' class='gform_fields top_label form_sublabel_below description_below validation_below'><div id="field_6_6" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_6_6'>Name</label><div class='ginput_container'><input name='input_6' id='input_6_6' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_6_6'>This field is for validation purposes and should be left unchanged.</div></div><div id="field_6_1" class="gfield gfield--type-text gfield--width-third gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_6_1'>First name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_1' id='input_6_1' type='text' value='' class='large'   tabindex='500' placeholder='First name*' aria-required="true" aria-invalid="false"   /></div></div><div id="field_6_5" class="gfield gfield--type-text gfield--width-third gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_6_5'>Last name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_5' id='input_6_5' type='text' value='' class='large'   tabindex='501' placeholder='Last name*' aria-required="true" aria-invalid="false"   /></div></div><div id="field_6_3" class="gfield gfield--type-email gfield--width-third gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_6_3'>Email<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_3' id='input_6_3' type='email' value='' class='large' tabindex='502'  placeholder='Email address*' aria-required="true" aria-invalid="false"  />
+                        </div></div></div></div>
+        <div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_6' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' value='Subscribe' tabindex='503' >Subscribe</button> <input type='hidden' name='gform_ajax' value='form_id=6&amp;title=&amp;description=&amp;tabindex=500&amp;theme=gravity-theme&amp;styles=[]&amp;hash=211eb2efc08182501ee58cdc9921c822' />
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_6' value='iframe' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_6' id='gform_theme_6' value='gravity-theme' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_6' id='gform_style_settings_6' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_6' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='6' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='EUR' value='0TIgATkEOJw+ZPIxBth4QPMGnbatM0r3SFIAHyK7XBEyy0kzyzRnKWWy0NnxEZ7I/AadgmGmHTZe/uu5QHr5xMxzifj9YtSom6dq+oOwqACRcm0=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_6' value='WyJbXSIsImFmMTFiZjA5OTVmNjhlMGQ3ZTQ0ODYwOTljYjNlYWZlIl0=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_6' id='gform_target_page_number_6' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_6' id='gform_source_page_number_6' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>
+		                <iframe style='display:none;width:0px;height:0px;' src='about:blank' name='gform_ajax_frame_6' id='gform_ajax_frame_6' title='This iframe contains the logic required to handle Ajax powered Gravity Forms.'></iframe>
+		                <script>window.addEventListener('DOMContentLoaded', function() {
+gform.initializeOnLoaded( function() {gformInitSpinner( 6, 'https://treesforall.nl/app/plugins/gravityforms/images/spinner.svg', true );jQuery('#gform_ajax_frame_6').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_6');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_6').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){jQuery('#gform_wrapper_6').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_6').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_6').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_6').offset().top - mt); }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_6').val();gformInitSpinner( 6, 'https://treesforall.nl/app/plugins/gravityforms/images/spinner.svg', true );jQuery(document).trigger('gform_page_loaded', [6, current_page]);window['gf_submitting_6'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_6').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_6').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [6]);window['gf_submitting_6'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_6').text());}else{jQuery('#gform_6').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger("gform_pre_post_render", [{ formId: "6", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_6" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_6";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_6" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 6, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );
+});</script>
+
+<p><span style="font-size: small;">This site is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply.</span><br />
+<span style="font-size: small;">We will of course carefully deal with your personal details. Do you want to know how we do this? More information can be found on our <a href="https://treesforall.nl/en/privacy/">privacy policy</a>.</span></p>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	<div class="container">
+
+	
+		<div class="row">
+							<div class=" col-12  col-lg footer-col">
+										<p><a href="/"><img decoding="async" class="alignnone size-medium wp-image-325" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E" alt="" width="1" height="1" data-lazy-src="https://treesforall.nl/app/uploads/2021/08/trees-for-all_beelmerk-white_2021-01.svg" /><noscript><img decoding="async" class="alignnone size-medium wp-image-325" src="https://treesforall.nl/app/uploads/2021/08/trees-for-all_beelmerk-white_2021-01.svg" alt="" width="1" height="1" /></noscript></a></p>
+
+				</div>
+							<div class=" col-12 col-md-6 col-lg footer-col">
+											<p class="footer-heading">Trees for all</p>
+										<ul>
+<li><a href="https://treesforall.nl/en/contact/">Contact</a></li>
+<li><a href="https://treesforall.nl/en/privacy/">Privacy</a></li>
+<li><a href="https://treesforall.nl/en/about-us/">About us</a></li>
+<li><a href="https://treesforall.nl/en/about-us/frequently-asked-questions/">FAQ</a></li>
+</ul>
+
+				</div>
+							<div class=" col-12 col-md-6 col-lg footer-col">
+											<p class="footer-heading">Join us</p>
+										<ul>
+<li><a href="#">Plant a tree</a></li>
+<li><a href="https://treesforall.nl/en/offset-carbon-emissions/">Offset carbon emissions</a></li>
+<li><a href="https://treesforall.nl/en/become-a-donor/">Become a donor</a></li>
+<li><a href="https://treesforall.nl/en/for-businesses/">Become a business partner</a></li>
+</ul>
+
+				</div>
+							<div class=" col-12 col-md-6 col-lg footer-col">
+											<p class="footer-heading">Current projects</p>
+										<ul>
+<li><a href="https://treesforall.nl/en/projects/#current-project">The Netherlands</a></li>
+<li><a href="https://treesforall.nl/en/projects/#current-project">International</a></li>
+</ul>
+
+				</div>
+							<div class=" col-12 col-md-6 col-lg footer-col">
+											<p class="footer-heading">Social</p>
+										<ul class="social-media">
+            <li>
+            <a target="_blank" aria-label="Facebook" href="https://www.facebook.com/treesforall.nl/" rel="external"><i><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="10" height="17" aria-label="Facebook logo"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></i></a>
+        </li>
+            <li>
+            <a target="_blank" aria-label="LinkedIn" href="https://www.linkedin.com/company/trees-for-all" rel="external"><i><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="15" height="17" aria-label="Linkedin logo"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></i></a>
+        </li>
+            <li>
+            <a target="_blank" aria-label="Instagram" href="https://www.instagram.com/treesforall_nl/" rel="external"><i><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="15" height="17" aria-label="Instagram logo"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></i></a>
+        </li>
+    </ul>
+
+				</div>
+					</div>
+
+	
+	<div class="row">
+		<div class="col-12">
+			<div class="copyright ">
+				<span>&copy;
+					All rights reserved. This site is not part of the Facebook website or Meta Inc. Additionally, this site is not endorsed by Facebook in any way. Facebook is a trademark of Meta, Inc. 
+					2026
+					Trees for All</span>
+				<div class="logos">
+											<a href="https://www.cbf.nl/organisatie/trees-for-all" target="_blank" aria-label="Logo link naar home">
+							<img width="77" height="40" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2077%2040'%3E%3C/svg%3E" alt="" title="cbf-logo-alternative-light" data-lazy-src="https://treesforall.nl/app/uploads/2022/02/cbf-logo-alternative-light.svg"/><noscript><img width="77" height="40" src="https://treesforall.nl/app/uploads/2022/02/cbf-logo-alternative-light.svg" alt="" title="cbf-logo-alternative-light"/></noscript>
+						</a>
+											<a href="https://www.kennisbankfilantropie.nl/anbi/trees-for-all" target="_blank" aria-label="Logo link naar home">
+							<img width="50" height="40" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2040'%3E%3C/svg%3E" alt="anbi-logo-wit" title="anbi-algemeen-white" data-lazy-src="https://treesforall.nl/app/uploads/2021/08/anbi-algemeen-white.svg"/><noscript><img width="50" height="40" src="https://treesforall.nl/app/uploads/2021/08/anbi-algemeen-white.svg" alt="anbi-logo-wit" title="anbi-algemeen-white"/></noscript>
+						</a>
+									</div>
+			</div>
+            <div class="footer-links">
+                <a href="/en/privacy" aria-label="Privacy link">Privacy & conditions</a>
+                            </div>
+		</div>
+	</div>
+</div>
+                    </footer>
+
+        <nav class="off-canvas-nav">
+            <div class="menu">
+                <div class="menu-nav">
+                            
+<ul>
+    
+                                                                        <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11658 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/join-us/" class="toggle-button">Join us</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>Join us</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-28273">
+                <a target="" href="https://treesforall.nl/en/plant-a-tree/"  data-subcategory="Join us">Plant a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11663">
+                <a target="" href="https://treesforall.nl/en/gift-a-tree/"  data-subcategory="Join us">Gift a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11755">
+                <a target="" href="https://treesforall.nl/en/offset-carbon-emissions/"  data-subcategory="Join us">Offset your carbon emissions</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-78147">
+                <a target="" href="https://treesforall.nl/en/become-a-donor/"  data-subcategory="Join us">Become a donor</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-41326">
+                <a target="" href="https://treesforall.nl/en/regular-donation/"  data-subcategory="Join us">Make a regular donation</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11754">
+                <a target="" href="https://treesforall.nl/en/legacy/"  data-subcategory="Join us">Bequest to Trees for All</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11756">
+                <a target="" href="https://treesforall.nl/en/support-trees-for-all/"  data-subcategory="Join us">Support Trees for All</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11750 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/for-businesses/" class="toggle-button">For businesses</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>For businesses</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-27787">
+                <a target="" href="https://treesforall.nl/en/for-businesses/plant-a-tree/"  data-subcategory="For businesses">Plant a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-19634">
+                <a target="" href="https://treesforall.nl/en/for-businesses/gift-a-tree-for-businesses/"  data-subcategory="For businesses">Gift a tree</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-24207">
+                <a target="" href="https://treesforall.nl/en/for-businesses/become-a-partner/"  data-subcategory="For businesses">Become a partner</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-24223">
+                <a target="" href="https://treesforall.nl/en/for-businesses/offset-carbon-emissions/"  data-subcategory="For businesses">Offset your carbon emissions</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11906">
+                <a target="" href="https://treesforall.nl/en/for-businesses/corporate-donation/"  data-subcategory="For businesses">Corporate donation</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11907">
+                <a target="" href="https://treesforall.nl/en/partnerships/"  data-subcategory="For businesses">Our partners</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10380 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/projects/" class="toggle-button">Our projects</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>Our projects</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-12914">
+                <a target="" href="https://treesforall.nl/en/projects/#current-project"  data-subcategory="Our projects">Current projects</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-13652">
+                <a target="" href="https://treesforall.nl/en/projects/#afgerond-project-en"  data-subcategory="Our projects">Completed projects</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10315 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/about-us/" class="toggle-button">About us</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>About us</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11909">
+                <a target="" href="https://treesforall.nl/en/about-us/"  data-subcategory="About us">About us</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-44295">
+                <a target="" href="https://treesforall.nl/en/our-approach/"  data-subcategory="About us">Our approach</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11910">
+                <a target="" href="https://treesforall.nl/en/about-us/team/"  data-subcategory="About us">Team</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11911">
+                <a target="" href="https://treesforall.nl/en/about-us/ambassadors/"  data-subcategory="About us">Our ambassadors</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10317">
+                <a target="" href="https://treesforall.nl/en/about-us/annual-reports/"  data-subcategory="About us">Annual reports and statutes</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-10316">
+                <a target="" href="https://treesforall.nl/en/about-us/careers/"  data-subcategory="About us">Jobs at Trees for All</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11908">
+                <a target="" href="https://treesforall.nl/en/about-us/frequently-asked-questions/"  data-subcategory="About us">Frequently asked questions</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page current_page_parent current-menu-item menu-item-10383 current-menu-item">
+                <a target="" href="https://treesforall.nl/en/news/"  data-subcategory="About us">News</a>
+                                            </li>
+                                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11912 menu-item-has-children">
+                <a target="" href="https://treesforall.nl/en/contact/" class="toggle-button">Contact</a>
+                                    <div class="toggle-button"></div>                        
+<ul>
+            <li class="back-to-mainmenu">
+            <span>Contact</span>
+        </li>
+    
+                                            <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-41266">
+                <a target="" href="https://treesforall.nl/en/contact/"  data-subcategory="Contact">Contact</a>
+                                            </li>
+                                <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-41267">
+                <a target="" href="https://treesforall.nl/en/about-us/frequently-asked-questions/"  data-subcategory="Contact">Frequently asked questions</a>
+                                            </li>
+            
+
+        </ul>
+            </li>
+            
+
+        </ul>
+                </div>
+
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="mobile-menu-extra">
+    <div class="extra-item">
+        <a href="https://www.instagram.com/treesforall_nl" target="_blank">
+            <span class="icon instagram"><img width="24" height="24" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="" data-lazy-src="https://treesforall.nl/app/themes/treesforall/static/images/icons/instagram-brands.svg"><noscript><img width="24" height="24" src="https://treesforall.nl/app/themes/treesforall/static/images/icons/instagram-brands.svg" alt=""></noscript></span>
+        </a>
+    </div>
+    <div class="extra-item">
+        <li class="languages menu-item-has-children">
+    <ul>
+                    <li class="langauges-item">
+                <a href="https://treesforall.nl/en/growing-phases-of-a-forest/" class="active">
+                    en
+                </a>
+            </li>
+                    <li class="langauges-item">
+                <a href="https://treesforall.nl/groeifases-van-een-bos/">
+                    nl
+                </a>
+            </li>
+            </ul>
+</li>    </div>
+    <div class="extra-item">
+        <button class="toggle-search-form" name="Zoeken">
+    <span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19">
+    <path id="search-regular" d="M18.869,17.4l-4.5-4.5a.44.44,0,0,0-.315-.13h-.49a7.717,7.717,0,1,0-.794.794v.49a.456.456,0,0,0,.13.315l4.5,4.5a.446.446,0,0,0,.631,0l.839-.839A.446.446,0,0,0,18.869,17.4ZM7.718,13.656a5.937,5.937,0,1,1,5.937-5.937A5.936,5.936,0,0,1,7.718,13.656Z" fill="#3a4147"/>
+</svg>    </span>
+</button>    </div>
+</div>                        </div>
+                        <div class="col-12">
+                                                            <a href="/en/plant-a-tree/" target="_self" class="button tertiary">Donate</a>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        
+        
+        <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/en/*"},{"not":{"href_matches":["/wp/wp-*.php","/wp/wp-admin/*","/app/uploads/*","/app/*","/app/plugins/*","/app/themes/treesforall/*","/en/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="wp-dom-ready-js" src="https://treesforall.nl/wp/wp-includes/js/dist/dom-ready.min.js?ver=a06281ae5cf5500e9317" data-rocket-defer defer></script>
+<script id="wp-hooks-js" src="https://treesforall.nl/wp/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="https://treesforall.nl/wp/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://treesforall.nl/wp/wp-includes/js/dist/a11y.min.js?ver=af934e5259bc51b8718e" data-rocket-defer defer></script>
+<script id="gform_placeholder-js" defer='defer' src="https://treesforall.nl/app/plugins/gravityforms/js/placeholders.jquery.min.js?ver=2.10.3"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://treesforall.nl/app/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=7c651d0ba638ce98b9c65141edddd567"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"17d955b50163834ce85ab36de4bfa577"},"ajax":{"ajaxurl":"https://treesforall.nl/wp/wp-admin/admin-ajax.php","ajax_submission_nonce":"a5096658a4","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"hmr_dev":"","public_path":"https://treesforall.nl/app/plugins/gravityforms/assets/js/dist/","config_nonce":"ca6880f03f"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://treesforall.nl/app/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=301fdc9aa6144168f3b854c4c2c8f6d3"></script>
+<script data-minify="1" defer id="akismet-frontend-js" src="https://treesforall.nl/app/cache/min/1/app/plugins/akismet/_inc/akismet-frontend.js?ver=1781709980"></script>
+<script data-minify="1" id="g2p-browser-language-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/browser-language.js?ver=1781710020" data-rocket-defer defer></script>
+<script id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"/forms/|/forms/bereken-jouw-persoonlijke-co2-footprint/|/25jaar(.*)/|/projecten/jubileumbos/|/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)|/refer/|/go/|/recommend/|/recommends/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https://treesforall.nl/en/","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script data-minify="1" id="g2p-tiny-slider-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/addons/tiny-slider/min/tiny-slider.js?ver=1781709983" data-rocket-defer defer></script>
+<script data-minify="1" id="g2p-slider-js" src="https://treesforall.nl/app/cache/min/1/app/themes/treesforall/static/js/gutenberg/slider.js?ver=1781709983" data-rocket-defer defer></script>
+<script>window.addEventListener('DOMContentLoaded', function() {
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 6) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+});</script>
+<script>window.addEventListener('DOMContentLoaded', function() {
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "6", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_6" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_6";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_6" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 6, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+});</script>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://treesforall.nl/app/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
+    </body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1781751273 -->
